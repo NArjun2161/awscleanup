@@ -59,7 +59,7 @@ pipeline {
             echo '✅ Script executed successfully!'
         }
         failure {
-            echo '❌ Script execution failed!'
+            echo '❌ Script execution failed'
         }
     }
 }
